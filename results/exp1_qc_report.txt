@@ -1,0 +1,10 @@
+EXP 1 QC Report
+Generated: 2026-08-29T11:17:10.852496
+
+RV benchmark source : Yang-Zhang synthetic proxy (Oxford-Man unavailable)
+OHLC observations   : 2930
+RV observations     : 2930
+Aligned observations: 2930
+Date range (aligned): 2003-09-10 to 2015-04-30
+Negative GK variance: 0
+Negative RS variance: 0

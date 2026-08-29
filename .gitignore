@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+*.env
+.venv/
+venv/
+ENV/
+.DS_Store
+.ipynb_checkpoints/
+*.ipynb
+
+# Raw market data - never commit
+data/*.csv
+data/*.parquet
+data/*.zip
+data/*.json
+data/oxford_man_rv.csv
+
+# Results artifacts are deliverables — keep everything in results/
+# (do NOT ignore results/*.csv or results/*.png)
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MLflow
+mlruns/
